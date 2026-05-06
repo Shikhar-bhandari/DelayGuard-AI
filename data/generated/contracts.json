@@ -1,0 +1,3010 @@
+[
+  {
+    "project_id": "demo-001",
+    "penalty_per_week": 45000,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 280000,
+    "handover_date": "2026-07-07",
+    "contract_value": 2800000
+  },
+  {
+    "project_id": "demo-002",
+    "penalty_per_week": 85000,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 850000,
+    "handover_date": "2026-07-03",
+    "contract_value": 8500000
+  },
+  {
+    "project_id": "demo-003",
+    "penalty_per_week": 20000,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 120000,
+    "handover_date": "2026-07-09",
+    "contract_value": 1200000
+  },
+  {
+    "project_id": "demo-004",
+    "penalty_per_week": 30000,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 180000,
+    "handover_date": "2026-07-05",
+    "contract_value": 1800000
+  },
+  {
+    "project_id": "active-001",
+    "penalty_per_week": 42321,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 431258,
+    "handover_date": "2027-01-26",
+    "contract_value": 3371230
+  },
+  {
+    "project_id": "active-002",
+    "penalty_per_week": 49145,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 413828,
+    "handover_date": "2026-08-31",
+    "contract_value": 2896987
+  },
+  {
+    "project_id": "active-003",
+    "penalty_per_week": 76340,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 631281,
+    "handover_date": "2026-09-22",
+    "contract_value": 4718028
+  },
+  {
+    "project_id": "active-004",
+    "penalty_per_week": 46537,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 249315,
+    "handover_date": "2027-01-27",
+    "contract_value": 3064217
+  },
+  {
+    "project_id": "active-005",
+    "penalty_per_week": 190325,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1263233,
+    "handover_date": "2026-08-19",
+    "contract_value": 9724173
+  },
+  {
+    "project_id": "active-006",
+    "penalty_per_week": 11648,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 97563,
+    "handover_date": "2026-07-02",
+    "contract_value": 1027021
+  },
+  {
+    "project_id": "active-007",
+    "penalty_per_week": 89392,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 678281,
+    "handover_date": "2026-07-11",
+    "contract_value": 6192553
+  },
+  {
+    "project_id": "active-008",
+    "penalty_per_week": 62367,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 326109,
+    "handover_date": "2026-11-30",
+    "contract_value": 3262152
+  },
+  {
+    "project_id": "active-009",
+    "penalty_per_week": 171428,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1144849,
+    "handover_date": "2026-10-27",
+    "contract_value": 9410817
+  },
+  {
+    "project_id": "active-010",
+    "penalty_per_week": 66844,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 399734,
+    "handover_date": "2026-11-13",
+    "contract_value": 4956272
+  },
+  {
+    "project_id": "active-011",
+    "penalty_per_week": 180613,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 923472,
+    "handover_date": "2026-12-02",
+    "contract_value": 9374152
+  },
+  {
+    "project_id": "active-012",
+    "penalty_per_week": 19395,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 113194,
+    "handover_date": "2026-08-09",
+    "contract_value": 1239653
+  },
+  {
+    "project_id": "active-013",
+    "penalty_per_week": 49277,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 596304,
+    "handover_date": "2027-01-21",
+    "contract_value": 4024499
+  },
+  {
+    "project_id": "active-014",
+    "penalty_per_week": 123133,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 722764,
+    "handover_date": "2026-11-18",
+    "contract_value": 6917985
+  },
+  {
+    "project_id": "active-015",
+    "penalty_per_week": 74013,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 639594,
+    "handover_date": "2026-07-29",
+    "contract_value": 4882463
+  },
+  {
+    "project_id": "active-016",
+    "penalty_per_week": 81226,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 592999,
+    "handover_date": "2027-01-05",
+    "contract_value": 5766630
+  },
+  {
+    "project_id": "active-017",
+    "penalty_per_week": 83482,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 744918,
+    "handover_date": "2026-08-27",
+    "contract_value": 5906444
+  },
+  {
+    "project_id": "active-018",
+    "penalty_per_week": 103841,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 673244,
+    "handover_date": "2026-12-30",
+    "contract_value": 7453166
+  },
+  {
+    "project_id": "active-019",
+    "penalty_per_week": 109284,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 649335,
+    "handover_date": "2026-12-22",
+    "contract_value": 5823376
+  },
+  {
+    "project_id": "active-020",
+    "penalty_per_week": 39494,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 334257,
+    "handover_date": "2026-09-07",
+    "contract_value": 3063646
+  },
+  {
+    "project_id": "hist-0001",
+    "penalty_per_week": 124766,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1125439,
+    "handover_date": "2021-12-14",
+    "contract_value": 13719561
+  },
+  {
+    "project_id": "hist-0002",
+    "penalty_per_week": 19625,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 155883,
+    "handover_date": "2022-07-21",
+    "contract_value": 1173851
+  },
+  {
+    "project_id": "hist-0003",
+    "penalty_per_week": 34050,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 209612,
+    "handover_date": "2022-07-15",
+    "contract_value": 2009620
+  },
+  {
+    "project_id": "hist-0004",
+    "penalty_per_week": 129501,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1799141,
+    "handover_date": "2023-02-08",
+    "contract_value": 12890902
+  },
+  {
+    "project_id": "hist-0005",
+    "penalty_per_week": 53021,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 562382,
+    "handover_date": "2023-03-25",
+    "contract_value": 5849757
+  },
+  {
+    "project_id": "hist-0006",
+    "penalty_per_week": 51265,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 495246,
+    "handover_date": "2024-02-01",
+    "contract_value": 5070422
+  },
+  {
+    "project_id": "hist-0007",
+    "penalty_per_week": 3231,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 34547,
+    "handover_date": "2022-12-06",
+    "contract_value": 344891
+  },
+  {
+    "project_id": "hist-0008",
+    "penalty_per_week": 158442,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1311498,
+    "handover_date": "2021-04-10",
+    "contract_value": 11612849
+  },
+  {
+    "project_id": "hist-0009",
+    "penalty_per_week": 22053,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 165161,
+    "handover_date": "2022-01-24",
+    "contract_value": 1165901
+  },
+  {
+    "project_id": "hist-0010",
+    "penalty_per_week": 14857,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 202202,
+    "handover_date": "2022-03-10",
+    "contract_value": 1471218
+  },
+  {
+    "project_id": "hist-0011",
+    "penalty_per_week": 101730,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 777711,
+    "handover_date": "2023-11-26",
+    "contract_value": 9123994
+  },
+  {
+    "project_id": "hist-0012",
+    "penalty_per_week": 60996,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 557523,
+    "handover_date": "2021-02-18",
+    "contract_value": 5742103
+  },
+  {
+    "project_id": "hist-0013",
+    "penalty_per_week": 9012,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 96033,
+    "handover_date": "2023-07-05",
+    "contract_value": 668085
+  },
+  {
+    "project_id": "hist-0014",
+    "penalty_per_week": 112390,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 926975,
+    "handover_date": "2023-11-24",
+    "contract_value": 6438070
+  },
+  {
+    "project_id": "hist-0015",
+    "penalty_per_week": 157364,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1536308,
+    "handover_date": "2022-07-04",
+    "contract_value": 10694271
+  },
+  {
+    "project_id": "hist-0016",
+    "penalty_per_week": 84069,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 537851,
+    "handover_date": "2021-03-10",
+    "contract_value": 6384862
+  },
+  {
+    "project_id": "hist-0017",
+    "penalty_per_week": 33165,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 669645,
+    "handover_date": "2021-05-18",
+    "contract_value": 5731983
+  },
+  {
+    "project_id": "hist-0018",
+    "penalty_per_week": 155802,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1482598,
+    "handover_date": "2022-01-17",
+    "contract_value": 13605944
+  },
+  {
+    "project_id": "hist-0019",
+    "penalty_per_week": 40573,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 530356,
+    "handover_date": "2022-05-15",
+    "contract_value": 5542022
+  },
+  {
+    "project_id": "hist-0020",
+    "penalty_per_week": 144808,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1166648,
+    "handover_date": "2023-08-28",
+    "contract_value": 12817678
+  },
+  {
+    "project_id": "hist-0021",
+    "penalty_per_week": 40609,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 276199,
+    "handover_date": "2022-03-06",
+    "contract_value": 3247669
+  },
+  {
+    "project_id": "hist-0022",
+    "penalty_per_week": 164781,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 927021,
+    "handover_date": "2022-01-12",
+    "contract_value": 8864488
+  },
+  {
+    "project_id": "hist-0023",
+    "penalty_per_week": 132729,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1239194,
+    "handover_date": "2021-11-19",
+    "contract_value": 11115708
+  },
+  {
+    "project_id": "hist-0024",
+    "penalty_per_week": 153186,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 998330,
+    "handover_date": "2023-03-25",
+    "contract_value": 9661069
+  },
+  {
+    "project_id": "hist-0025",
+    "penalty_per_week": 46073,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 301320,
+    "handover_date": "2021-11-14",
+    "contract_value": 2607963
+  },
+  {
+    "project_id": "hist-0026",
+    "penalty_per_week": 155711,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1291060,
+    "handover_date": "2022-08-31",
+    "contract_value": 9149306
+  },
+  {
+    "project_id": "hist-0027",
+    "penalty_per_week": 55124,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 762726,
+    "handover_date": "2021-04-05",
+    "contract_value": 5925238
+  },
+  {
+    "project_id": "hist-0028",
+    "penalty_per_week": 48571,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 725440,
+    "handover_date": "2022-02-05",
+    "contract_value": 6219270
+  },
+  {
+    "project_id": "hist-0029",
+    "penalty_per_week": 10074,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 120133,
+    "handover_date": "2022-07-04",
+    "contract_value": 1034947
+  },
+  {
+    "project_id": "hist-0030",
+    "penalty_per_week": 84845,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 632701,
+    "handover_date": "2021-10-29",
+    "contract_value": 5689033
+  },
+  {
+    "project_id": "hist-0031",
+    "penalty_per_week": 201013,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1160942,
+    "handover_date": "2021-03-19",
+    "contract_value": 10451806
+  },
+  {
+    "project_id": "hist-0032",
+    "penalty_per_week": 112586,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 795685,
+    "handover_date": "2021-08-03",
+    "contract_value": 6128829
+  },
+  {
+    "project_id": "hist-0033",
+    "penalty_per_week": 100422,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 670522,
+    "handover_date": "2022-03-07",
+    "contract_value": 6079998
+  },
+  {
+    "project_id": "hist-0034",
+    "penalty_per_week": 271986,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1776337,
+    "handover_date": "2021-06-24",
+    "contract_value": 14145167
+  },
+  {
+    "project_id": "hist-0035",
+    "penalty_per_week": 51153,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 377973,
+    "handover_date": "2023-04-08",
+    "contract_value": 4355688
+  },
+  {
+    "project_id": "hist-0036",
+    "penalty_per_week": 11054,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 90174,
+    "handover_date": "2023-03-14",
+    "contract_value": 1059041
+  },
+  {
+    "project_id": "hist-0037",
+    "penalty_per_week": 160190,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1646552,
+    "handover_date": "2022-05-05",
+    "contract_value": 12703720
+  },
+  {
+    "project_id": "hist-0038",
+    "penalty_per_week": 39495,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 449279,
+    "handover_date": "2020-12-04",
+    "contract_value": 3500829
+  },
+  {
+    "project_id": "hist-0039",
+    "penalty_per_week": 50229,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 613899,
+    "handover_date": "2022-07-10",
+    "contract_value": 5148684
+  },
+  {
+    "project_id": "hist-0040",
+    "penalty_per_week": 123228,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 957675,
+    "handover_date": "2022-08-18",
+    "contract_value": 11002933
+  },
+  {
+    "project_id": "hist-0041",
+    "penalty_per_week": 66119,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1865492,
+    "handover_date": "2022-05-03",
+    "contract_value": 12866188
+  },
+  {
+    "project_id": "hist-0042",
+    "penalty_per_week": 42403,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 801836,
+    "handover_date": "2023-02-11",
+    "contract_value": 8310350
+  },
+  {
+    "project_id": "hist-0043",
+    "penalty_per_week": 133052,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 879979,
+    "handover_date": "2021-06-29",
+    "contract_value": 10296107
+  },
+  {
+    "project_id": "hist-0044",
+    "penalty_per_week": 97180,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1077344,
+    "handover_date": "2022-04-10",
+    "contract_value": 7408462
+  },
+  {
+    "project_id": "hist-0045",
+    "penalty_per_week": 62837,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 660346,
+    "handover_date": "2023-02-10",
+    "contract_value": 8028009
+  },
+  {
+    "project_id": "hist-0046",
+    "penalty_per_week": 168520,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1870714,
+    "handover_date": "2022-02-16",
+    "contract_value": 12634812
+  },
+  {
+    "project_id": "hist-0047",
+    "penalty_per_week": 86974,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 654913,
+    "handover_date": "2023-03-08",
+    "contract_value": 4804038
+  },
+  {
+    "project_id": "hist-0048",
+    "penalty_per_week": 51057,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 980220,
+    "handover_date": "2021-10-05",
+    "contract_value": 9737598
+  },
+  {
+    "project_id": "hist-0049",
+    "penalty_per_week": 13391,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 276636,
+    "handover_date": "2022-05-29",
+    "contract_value": 2606725
+  },
+  {
+    "project_id": "hist-0050",
+    "penalty_per_week": 157112,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1233619,
+    "handover_date": "2020-06-07",
+    "contract_value": 14698528
+  },
+  {
+    "project_id": "hist-0051",
+    "penalty_per_week": 157940,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1077970,
+    "handover_date": "2022-08-04",
+    "contract_value": 9369132
+  },
+  {
+    "project_id": "hist-0052",
+    "penalty_per_week": 83860,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1855658,
+    "handover_date": "2023-01-19",
+    "contract_value": 12709356
+  },
+  {
+    "project_id": "hist-0053",
+    "penalty_per_week": 15407,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 183505,
+    "handover_date": "2021-09-08",
+    "contract_value": 1361446
+  },
+  {
+    "project_id": "hist-0054",
+    "penalty_per_week": 78586,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 901167,
+    "handover_date": "2022-05-24",
+    "contract_value": 8537735
+  },
+  {
+    "project_id": "hist-0055",
+    "penalty_per_week": 146254,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 825793,
+    "handover_date": "2020-10-19",
+    "contract_value": 9420853
+  },
+  {
+    "project_id": "hist-0056",
+    "penalty_per_week": 17796,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 194705,
+    "handover_date": "2021-03-08",
+    "contract_value": 1740404
+  },
+  {
+    "project_id": "hist-0057",
+    "penalty_per_week": 39111,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 340854,
+    "handover_date": "2023-10-27",
+    "contract_value": 3610554
+  },
+  {
+    "project_id": "hist-0058",
+    "penalty_per_week": 28643,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 275407,
+    "handover_date": "2022-01-28",
+    "contract_value": 2262077
+  },
+  {
+    "project_id": "hist-0059",
+    "penalty_per_week": 173382,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1712780,
+    "handover_date": "2024-03-05",
+    "contract_value": 12757389
+  },
+  {
+    "project_id": "hist-0060",
+    "penalty_per_week": 230048,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1579204,
+    "handover_date": "2022-03-29",
+    "contract_value": 13467586
+  },
+  {
+    "project_id": "hist-0061",
+    "penalty_per_week": 87052,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1014005,
+    "handover_date": "2021-11-24",
+    "contract_value": 7883162
+  },
+  {
+    "project_id": "hist-0062",
+    "penalty_per_week": 254791,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1491636,
+    "handover_date": "2022-10-28",
+    "contract_value": 13451487
+  },
+  {
+    "project_id": "hist-0063",
+    "penalty_per_week": 27116,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 586665,
+    "handover_date": "2022-08-02",
+    "contract_value": 4141091
+  },
+  {
+    "project_id": "hist-0064",
+    "penalty_per_week": 79087,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 421275,
+    "handover_date": "2022-09-10",
+    "contract_value": 4463551
+  },
+  {
+    "project_id": "hist-0065",
+    "penalty_per_week": 12198,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 106162,
+    "handover_date": "2021-02-22",
+    "contract_value": 968183
+  },
+  {
+    "project_id": "hist-0066",
+    "penalty_per_week": 35763,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 264372,
+    "handover_date": "2020-10-19",
+    "contract_value": 2303921
+  },
+  {
+    "project_id": "hist-0067",
+    "penalty_per_week": 73881,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 401293,
+    "handover_date": "2023-10-05",
+    "contract_value": 4131990
+  },
+  {
+    "project_id": "hist-0068",
+    "penalty_per_week": 14012,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 230507,
+    "handover_date": "2023-02-23",
+    "contract_value": 1749308
+  },
+  {
+    "project_id": "hist-0069",
+    "penalty_per_week": 92199,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 644611,
+    "handover_date": "2021-04-15",
+    "contract_value": 4994689
+  },
+  {
+    "project_id": "hist-0070",
+    "penalty_per_week": 24218,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 266118,
+    "handover_date": "2022-12-13",
+    "contract_value": 2944347
+  },
+  {
+    "project_id": "hist-0071",
+    "penalty_per_week": 19170,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 139763,
+    "handover_date": "2023-05-21",
+    "contract_value": 1016325
+  },
+  {
+    "project_id": "hist-0072",
+    "penalty_per_week": 90371,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 683051,
+    "handover_date": "2023-10-19",
+    "contract_value": 8347769
+  },
+  {
+    "project_id": "hist-0073",
+    "penalty_per_week": 121417,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 754646,
+    "handover_date": "2020-08-31",
+    "contract_value": 6319382
+  },
+  {
+    "project_id": "hist-0074",
+    "penalty_per_week": 121789,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1085382,
+    "handover_date": "2022-09-07",
+    "contract_value": 12120186
+  },
+  {
+    "project_id": "hist-0075",
+    "penalty_per_week": 106003,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 680770,
+    "handover_date": "2022-05-29",
+    "contract_value": 6118508
+  },
+  {
+    "project_id": "hist-0076",
+    "penalty_per_week": 121526,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1298048,
+    "handover_date": "2023-07-24",
+    "contract_value": 10595250
+  },
+  {
+    "project_id": "hist-0077",
+    "penalty_per_week": 248124,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1163364,
+    "handover_date": "2023-03-28",
+    "contract_value": 13468043
+  },
+  {
+    "project_id": "hist-0078",
+    "penalty_per_week": 75081,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1463924,
+    "handover_date": "2022-03-15",
+    "contract_value": 9887934
+  },
+  {
+    "project_id": "hist-0079",
+    "penalty_per_week": 33256,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 280238,
+    "handover_date": "2021-03-17",
+    "contract_value": 1981144
+  },
+  {
+    "project_id": "hist-0080",
+    "penalty_per_week": 186997,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1237672,
+    "handover_date": "2022-05-05",
+    "contract_value": 13286083
+  },
+  {
+    "project_id": "hist-0081",
+    "penalty_per_week": 11306,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 119669,
+    "handover_date": "2022-04-07",
+    "contract_value": 812765
+  },
+  {
+    "project_id": "hist-0082",
+    "penalty_per_week": 73807,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 743666,
+    "handover_date": "2022-10-30",
+    "contract_value": 6150369
+  },
+  {
+    "project_id": "hist-0083",
+    "penalty_per_week": 210143,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1210675,
+    "handover_date": "2023-01-31",
+    "contract_value": 11295796
+  },
+  {
+    "project_id": "hist-0084",
+    "penalty_per_week": 157785,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1677975,
+    "handover_date": "2022-02-17",
+    "contract_value": 14920206
+  },
+  {
+    "project_id": "hist-0085",
+    "penalty_per_week": 190134,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1442579,
+    "handover_date": "2021-05-29",
+    "contract_value": 13110564
+  },
+  {
+    "project_id": "hist-0086",
+    "penalty_per_week": 63701,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 693318,
+    "handover_date": "2022-07-28",
+    "contract_value": 8523833
+  },
+  {
+    "project_id": "hist-0087",
+    "penalty_per_week": 207276,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1160565,
+    "handover_date": "2021-03-09",
+    "contract_value": 12358896
+  },
+  {
+    "project_id": "hist-0088",
+    "penalty_per_week": 38316,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 941562,
+    "handover_date": "2021-02-18",
+    "contract_value": 7447013
+  },
+  {
+    "project_id": "hist-0089",
+    "penalty_per_week": 149587,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1201471,
+    "handover_date": "2023-01-21",
+    "contract_value": 10556300
+  },
+  {
+    "project_id": "hist-0090",
+    "penalty_per_week": 197238,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 945696,
+    "handover_date": "2021-10-24",
+    "contract_value": 11094439
+  },
+  {
+    "project_id": "hist-0091",
+    "penalty_per_week": 152630,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 841966,
+    "handover_date": "2023-10-27",
+    "contract_value": 9697771
+  },
+  {
+    "project_id": "hist-0092",
+    "penalty_per_week": 257903,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1552434,
+    "handover_date": "2022-11-02",
+    "contract_value": 13254446
+  },
+  {
+    "project_id": "hist-0093",
+    "penalty_per_week": 42590,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 680645,
+    "handover_date": "2022-12-12",
+    "contract_value": 5314930
+  },
+  {
+    "project_id": "hist-0094",
+    "penalty_per_week": 69172,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 424611,
+    "handover_date": "2021-10-28",
+    "contract_value": 4503716
+  },
+  {
+    "project_id": "hist-0095",
+    "penalty_per_week": 181953,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1099798,
+    "handover_date": "2022-07-22",
+    "contract_value": 10933206
+  },
+  {
+    "project_id": "hist-0096",
+    "penalty_per_week": 92122,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 648587,
+    "handover_date": "2021-10-16",
+    "contract_value": 6162008
+  },
+  {
+    "project_id": "hist-0097",
+    "penalty_per_week": 101370,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 780528,
+    "handover_date": "2022-05-29",
+    "contract_value": 5273336
+  },
+  {
+    "project_id": "hist-0098",
+    "penalty_per_week": 78285,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 730487,
+    "handover_date": "2022-12-09",
+    "contract_value": 6810106
+  },
+  {
+    "project_id": "hist-0099",
+    "penalty_per_week": 93401,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1637812,
+    "handover_date": "2022-11-21",
+    "contract_value": 13638173
+  },
+  {
+    "project_id": "hist-0100",
+    "penalty_per_week": 127694,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 737238,
+    "handover_date": "2022-12-20",
+    "contract_value": 8473698
+  },
+  {
+    "project_id": "hist-0101",
+    "penalty_per_week": 30774,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 164893,
+    "handover_date": "2022-09-11",
+    "contract_value": 1675290
+  },
+  {
+    "project_id": "hist-0102",
+    "penalty_per_week": 22774,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 405379,
+    "handover_date": "2023-10-21",
+    "contract_value": 3082393
+  },
+  {
+    "project_id": "hist-0103",
+    "penalty_per_week": 57622,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 620300,
+    "handover_date": "2022-11-02",
+    "contract_value": 4520919
+  },
+  {
+    "project_id": "hist-0104",
+    "penalty_per_week": 136429,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 791525,
+    "handover_date": "2021-01-04",
+    "contract_value": 7102428
+  },
+  {
+    "project_id": "hist-0105",
+    "penalty_per_week": 181984,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 2003246,
+    "handover_date": "2021-03-25",
+    "contract_value": 14183511
+  },
+  {
+    "project_id": "hist-0106",
+    "penalty_per_week": 41001,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 550426,
+    "handover_date": "2023-04-16",
+    "contract_value": 5599951
+  },
+  {
+    "project_id": "hist-0107",
+    "penalty_per_week": 233519,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1634945,
+    "handover_date": "2021-09-09",
+    "contract_value": 11994682
+  },
+  {
+    "project_id": "hist-0108",
+    "penalty_per_week": 46603,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 270585,
+    "handover_date": "2020-10-31",
+    "contract_value": 3143451
+  },
+  {
+    "project_id": "hist-0109",
+    "penalty_per_week": 163387,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1074561,
+    "handover_date": "2022-06-07",
+    "contract_value": 8413963
+  },
+  {
+    "project_id": "hist-0110",
+    "penalty_per_week": 229155,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1216566,
+    "handover_date": "2022-07-14",
+    "contract_value": 12666691
+  },
+  {
+    "project_id": "hist-0111",
+    "penalty_per_week": 35576,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 295003,
+    "handover_date": "2023-09-07",
+    "contract_value": 2319442
+  },
+  {
+    "project_id": "hist-0112",
+    "penalty_per_week": 87963,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 998908,
+    "handover_date": "2022-12-25",
+    "contract_value": 9258741
+  },
+  {
+    "project_id": "hist-0113",
+    "penalty_per_week": 190973,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1160503,
+    "handover_date": "2022-09-16",
+    "contract_value": 10595569
+  },
+  {
+    "project_id": "hist-0114",
+    "penalty_per_week": 45342,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 619092,
+    "handover_date": "2021-09-26",
+    "contract_value": 4703218
+  },
+  {
+    "project_id": "hist-0115",
+    "penalty_per_week": 78284,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 747684,
+    "handover_date": "2023-07-18",
+    "contract_value": 5111072
+  },
+  {
+    "project_id": "hist-0116",
+    "penalty_per_week": 62295,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 795686,
+    "handover_date": "2021-06-10",
+    "contract_value": 8554323
+  },
+  {
+    "project_id": "hist-0117",
+    "penalty_per_week": 53964,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 786918,
+    "handover_date": "2023-01-08",
+    "contract_value": 6755837
+  },
+  {
+    "project_id": "hist-0118",
+    "penalty_per_week": 89952,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 890141,
+    "handover_date": "2021-12-24",
+    "contract_value": 10302782
+  },
+  {
+    "project_id": "hist-0119",
+    "penalty_per_week": 86007,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 799054,
+    "handover_date": "2022-05-31",
+    "contract_value": 9420439
+  },
+  {
+    "project_id": "hist-0120",
+    "penalty_per_week": 19895,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 231408,
+    "handover_date": "2021-04-16",
+    "contract_value": 2477250
+  },
+  {
+    "project_id": "hist-0121",
+    "penalty_per_week": 47137,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 414267,
+    "handover_date": "2022-02-09",
+    "contract_value": 3478618
+  },
+  {
+    "project_id": "hist-0122",
+    "penalty_per_week": 153978,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1051896,
+    "handover_date": "2021-09-19",
+    "contract_value": 13146452
+  },
+  {
+    "project_id": "hist-0123",
+    "penalty_per_week": 55425,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 852162,
+    "handover_date": "2020-11-09",
+    "contract_value": 9967576
+  },
+  {
+    "project_id": "hist-0124",
+    "penalty_per_week": 54488,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 647340,
+    "handover_date": "2022-09-02",
+    "contract_value": 7546678
+  },
+  {
+    "project_id": "hist-0125",
+    "penalty_per_week": 61482,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 699147,
+    "handover_date": "2021-07-07",
+    "contract_value": 7689750
+  },
+  {
+    "project_id": "hist-0126",
+    "penalty_per_week": 53165,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 264332,
+    "handover_date": "2021-07-02",
+    "contract_value": 3157489
+  },
+  {
+    "project_id": "hist-0127",
+    "penalty_per_week": 253091,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 2033757,
+    "handover_date": "2020-12-25",
+    "contract_value": 13921301
+  },
+  {
+    "project_id": "hist-0128",
+    "penalty_per_week": 129053,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1227933,
+    "handover_date": "2022-03-27",
+    "contract_value": 13219295
+  },
+  {
+    "project_id": "hist-0129",
+    "penalty_per_week": 81052,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1194964,
+    "handover_date": "2023-01-25",
+    "contract_value": 10445379
+  },
+  {
+    "project_id": "hist-0130",
+    "penalty_per_week": 119070,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1040911,
+    "handover_date": "2024-06-02",
+    "contract_value": 9295261
+  },
+  {
+    "project_id": "hist-0131",
+    "penalty_per_week": 30232,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 287225,
+    "handover_date": "2023-06-13",
+    "contract_value": 2570069
+  },
+  {
+    "project_id": "hist-0132",
+    "penalty_per_week": 127326,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1323265,
+    "handover_date": "2020-10-14",
+    "contract_value": 13204309
+  },
+  {
+    "project_id": "hist-0133",
+    "penalty_per_week": 103349,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1077093,
+    "handover_date": "2022-04-18",
+    "contract_value": 7295376
+  },
+  {
+    "project_id": "hist-0134",
+    "penalty_per_week": 30674,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 351269,
+    "handover_date": "2023-05-10",
+    "contract_value": 2476225
+  },
+  {
+    "project_id": "hist-0135",
+    "penalty_per_week": 249644,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 2055222,
+    "handover_date": "2022-05-07",
+    "contract_value": 14259361
+  },
+  {
+    "project_id": "hist-0136",
+    "penalty_per_week": 55425,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 399038,
+    "handover_date": "2022-11-14",
+    "contract_value": 3084505
+  },
+  {
+    "project_id": "hist-0137",
+    "penalty_per_week": 30043,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 202857,
+    "handover_date": "2021-06-16",
+    "contract_value": 2526624
+  },
+  {
+    "project_id": "hist-0138",
+    "penalty_per_week": 20247,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 328825,
+    "handover_date": "2022-04-23",
+    "contract_value": 2674929
+  },
+  {
+    "project_id": "hist-0139",
+    "penalty_per_week": 23294,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 173979,
+    "handover_date": "2023-08-31",
+    "contract_value": 1931802
+  },
+  {
+    "project_id": "hist-0140",
+    "penalty_per_week": 26291,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 601105,
+    "handover_date": "2021-12-18",
+    "contract_value": 4388457
+  },
+  {
+    "project_id": "hist-0141",
+    "penalty_per_week": 112440,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 740171,
+    "handover_date": "2024-03-06",
+    "contract_value": 7899649
+  },
+  {
+    "project_id": "hist-0142",
+    "penalty_per_week": 119659,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1274852,
+    "handover_date": "2022-12-16",
+    "contract_value": 10789355
+  },
+  {
+    "project_id": "hist-0143",
+    "penalty_per_week": 117896,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1719639,
+    "handover_date": "2023-07-30",
+    "contract_value": 14058515
+  },
+  {
+    "project_id": "hist-0144",
+    "penalty_per_week": 218505,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1328675,
+    "handover_date": "2022-09-18",
+    "contract_value": 11776857
+  },
+  {
+    "project_id": "hist-0145",
+    "penalty_per_week": 69125,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 620282,
+    "handover_date": "2022-03-16",
+    "contract_value": 4917376
+  },
+  {
+    "project_id": "hist-0146",
+    "penalty_per_week": 57294,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 606425,
+    "handover_date": "2023-02-13",
+    "contract_value": 5356101
+  },
+  {
+    "project_id": "hist-0147",
+    "penalty_per_week": 176127,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 943389,
+    "handover_date": "2021-05-23",
+    "contract_value": 11670223
+  },
+  {
+    "project_id": "hist-0148",
+    "penalty_per_week": 25973,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 153908,
+    "handover_date": "2023-11-18",
+    "contract_value": 1570273
+  },
+  {
+    "project_id": "hist-0149",
+    "penalty_per_week": 168451,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1019686,
+    "handover_date": "2020-09-16",
+    "contract_value": 11253262
+  },
+  {
+    "project_id": "hist-0150",
+    "penalty_per_week": 61282,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1183501,
+    "handover_date": "2022-10-18",
+    "contract_value": 8011468
+  },
+  {
+    "project_id": "hist-0151",
+    "penalty_per_week": 55642,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1144489,
+    "handover_date": "2021-07-30",
+    "contract_value": 10019808
+  },
+  {
+    "project_id": "hist-0152",
+    "penalty_per_week": 17492,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 276159,
+    "handover_date": "2022-05-24",
+    "contract_value": 2325773
+  },
+  {
+    "project_id": "hist-0153",
+    "penalty_per_week": 177687,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1286904,
+    "handover_date": "2023-01-20",
+    "contract_value": 12332598
+  },
+  {
+    "project_id": "hist-0154",
+    "penalty_per_week": 15124,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 233822,
+    "handover_date": "2020-09-13",
+    "contract_value": 2051895
+  },
+  {
+    "project_id": "hist-0155",
+    "penalty_per_week": 56803,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 367933,
+    "handover_date": "2022-04-13",
+    "contract_value": 3692535
+  },
+  {
+    "project_id": "hist-0156",
+    "penalty_per_week": 55589,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1303596,
+    "handover_date": "2020-12-24",
+    "contract_value": 9925101
+  },
+  {
+    "project_id": "hist-0157",
+    "penalty_per_week": 210843,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1900302,
+    "handover_date": "2022-06-03",
+    "contract_value": 13551630
+  },
+  {
+    "project_id": "hist-0158",
+    "penalty_per_week": 87223,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 785607,
+    "handover_date": "2022-08-25",
+    "contract_value": 5919187
+  },
+  {
+    "project_id": "hist-0159",
+    "penalty_per_week": 211539,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1224982,
+    "handover_date": "2020-12-17",
+    "contract_value": 10823948
+  },
+  {
+    "project_id": "hist-0160",
+    "penalty_per_week": 21896,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 389748,
+    "handover_date": "2021-09-21",
+    "contract_value": 3242041
+  },
+  {
+    "project_id": "hist-0161",
+    "penalty_per_week": 44212,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 248423,
+    "handover_date": "2023-07-01",
+    "contract_value": 2767651
+  },
+  {
+    "project_id": "hist-0162",
+    "penalty_per_week": 38740,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 781806,
+    "handover_date": "2022-12-11",
+    "contract_value": 7474616
+  },
+  {
+    "project_id": "hist-0163",
+    "penalty_per_week": 76893,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 965027,
+    "handover_date": "2023-07-11",
+    "contract_value": 9625008
+  },
+  {
+    "project_id": "hist-0164",
+    "penalty_per_week": 291628,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1577899,
+    "handover_date": "2022-09-20",
+    "contract_value": 14868427
+  },
+  {
+    "project_id": "hist-0165",
+    "penalty_per_week": 204724,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1057106,
+    "handover_date": "2022-09-03",
+    "contract_value": 11799837
+  },
+  {
+    "project_id": "hist-0166",
+    "penalty_per_week": 71210,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1252944,
+    "handover_date": "2023-05-13",
+    "contract_value": 13110906
+  },
+  {
+    "project_id": "hist-0167",
+    "penalty_per_week": 82974,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1691217,
+    "handover_date": "2022-09-14",
+    "contract_value": 11550811
+  },
+  {
+    "project_id": "hist-0168",
+    "penalty_per_week": 140444,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 773495,
+    "handover_date": "2021-09-12",
+    "contract_value": 9019581
+  },
+  {
+    "project_id": "hist-0169",
+    "penalty_per_week": 31556,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 277360,
+    "handover_date": "2021-10-13",
+    "contract_value": 3130705
+  },
+  {
+    "project_id": "hist-0170",
+    "penalty_per_week": 72448,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1031521,
+    "handover_date": "2023-05-16",
+    "contract_value": 9023295
+  },
+  {
+    "project_id": "hist-0171",
+    "penalty_per_week": 103099,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 805439,
+    "handover_date": "2023-09-28",
+    "contract_value": 8182244
+  },
+  {
+    "project_id": "hist-0172",
+    "penalty_per_week": 9376,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 75536,
+    "handover_date": "2022-08-30",
+    "contract_value": 630712
+  },
+  {
+    "project_id": "hist-0173",
+    "penalty_per_week": 217550,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1675620,
+    "handover_date": "2021-11-22",
+    "contract_value": 13798998
+  },
+  {
+    "project_id": "hist-0174",
+    "penalty_per_week": 178029,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1558814,
+    "handover_date": "2023-01-06",
+    "contract_value": 13871651
+  },
+  {
+    "project_id": "hist-0175",
+    "penalty_per_week": 67972,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 683527,
+    "handover_date": "2022-06-25",
+    "contract_value": 4635179
+  },
+  {
+    "project_id": "hist-0176",
+    "penalty_per_week": 53184,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 295418,
+    "handover_date": "2022-01-19",
+    "contract_value": 2720581
+  },
+  {
+    "project_id": "hist-0177",
+    "penalty_per_week": 248807,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1121853,
+    "handover_date": "2021-06-24",
+    "contract_value": 13927298
+  },
+  {
+    "project_id": "hist-0178",
+    "penalty_per_week": 16677,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 188468,
+    "handover_date": "2023-02-12",
+    "contract_value": 1413457
+  },
+  {
+    "project_id": "hist-0179",
+    "penalty_per_week": 64255,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 272992,
+    "handover_date": "2022-06-25",
+    "contract_value": 3351595
+  },
+  {
+    "project_id": "hist-0180",
+    "penalty_per_week": 147078,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1564509,
+    "handover_date": "2024-03-03",
+    "contract_value": 12823235
+  },
+  {
+    "project_id": "hist-0181",
+    "penalty_per_week": 78478,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 631760,
+    "handover_date": "2021-01-20",
+    "contract_value": 6244195
+  },
+  {
+    "project_id": "hist-0182",
+    "penalty_per_week": 81906,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1051619,
+    "handover_date": "2023-05-16",
+    "contract_value": 11329668
+  },
+  {
+    "project_id": "hist-0183",
+    "penalty_per_week": 110415,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 596150,
+    "handover_date": "2021-08-18",
+    "contract_value": 7286351
+  },
+  {
+    "project_id": "hist-0184",
+    "penalty_per_week": 180818,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1183951,
+    "handover_date": "2020-11-29",
+    "contract_value": 13690684
+  },
+  {
+    "project_id": "hist-0185",
+    "penalty_per_week": 184588,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1612907,
+    "handover_date": "2022-09-29",
+    "contract_value": 12991806
+  },
+  {
+    "project_id": "hist-0186",
+    "penalty_per_week": 156957,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1001804,
+    "handover_date": "2022-08-04",
+    "contract_value": 11387311
+  },
+  {
+    "project_id": "hist-0187",
+    "penalty_per_week": 75063,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 962538,
+    "handover_date": "2022-08-13",
+    "contract_value": 11887390
+  },
+  {
+    "project_id": "hist-0188",
+    "penalty_per_week": 116206,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 776555,
+    "handover_date": "2021-02-15",
+    "contract_value": 5901074
+  },
+  {
+    "project_id": "hist-0189",
+    "penalty_per_week": 105688,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1105629,
+    "handover_date": "2022-09-28",
+    "contract_value": 7650277
+  },
+  {
+    "project_id": "hist-0190",
+    "penalty_per_week": 48159,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 862459,
+    "handover_date": "2022-03-07",
+    "contract_value": 6319442
+  },
+  {
+    "project_id": "hist-0191",
+    "penalty_per_week": 83155,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 472255,
+    "handover_date": "2023-03-26",
+    "contract_value": 5201010
+  },
+  {
+    "project_id": "hist-0192",
+    "penalty_per_week": 68788,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 795638,
+    "handover_date": "2022-12-08",
+    "contract_value": 5975793
+  },
+  {
+    "project_id": "hist-0193",
+    "penalty_per_week": 119319,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 884721,
+    "handover_date": "2022-11-02",
+    "contract_value": 9316637
+  },
+  {
+    "project_id": "hist-0194",
+    "penalty_per_week": 64918,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 443269,
+    "handover_date": "2021-10-02",
+    "contract_value": 5073713
+  },
+  {
+    "project_id": "hist-0195",
+    "penalty_per_week": 16885,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 312888,
+    "handover_date": "2023-08-08",
+    "contract_value": 2432786
+  },
+  {
+    "project_id": "hist-0196",
+    "penalty_per_week": 108928,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 883914,
+    "handover_date": "2023-11-05",
+    "contract_value": 6630138
+  },
+  {
+    "project_id": "hist-0197",
+    "penalty_per_week": 113528,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 800516,
+    "handover_date": "2022-01-19",
+    "contract_value": 9053576
+  },
+  {
+    "project_id": "hist-0198",
+    "penalty_per_week": 76579,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 670905,
+    "handover_date": "2021-12-16",
+    "contract_value": 6842102
+  },
+  {
+    "project_id": "hist-0199",
+    "penalty_per_week": 127365,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 931464,
+    "handover_date": "2023-01-05",
+    "contract_value": 7409386
+  },
+  {
+    "project_id": "hist-0200",
+    "penalty_per_week": 117781,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 982656,
+    "handover_date": "2022-02-03",
+    "contract_value": 8014152
+  },
+  {
+    "project_id": "hist-0201",
+    "penalty_per_week": 61084,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 375165,
+    "handover_date": "2021-07-01",
+    "contract_value": 4016501
+  },
+  {
+    "project_id": "hist-0202",
+    "penalty_per_week": 77686,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1473653,
+    "handover_date": "2022-06-29",
+    "contract_value": 9861390
+  },
+  {
+    "project_id": "hist-0203",
+    "penalty_per_week": 14054,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 68054,
+    "handover_date": "2021-12-21",
+    "contract_value": 725670
+  },
+  {
+    "project_id": "hist-0204",
+    "penalty_per_week": 86115,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1217448,
+    "handover_date": "2021-06-19",
+    "contract_value": 14521914
+  },
+  {
+    "project_id": "hist-0205",
+    "penalty_per_week": 197210,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1420481,
+    "handover_date": "2022-01-02",
+    "contract_value": 13544209
+  },
+  {
+    "project_id": "hist-0206",
+    "penalty_per_week": 115951,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 838623,
+    "handover_date": "2022-04-01",
+    "contract_value": 8141710
+  },
+  {
+    "project_id": "hist-0207",
+    "penalty_per_week": 30160,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 474454,
+    "handover_date": "2021-10-30",
+    "contract_value": 3640727
+  },
+  {
+    "project_id": "hist-0208",
+    "penalty_per_week": 179138,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1034830,
+    "handover_date": "2022-03-10",
+    "contract_value": 10635234
+  },
+  {
+    "project_id": "hist-0209",
+    "penalty_per_week": 58431,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 592421,
+    "handover_date": "2021-03-30",
+    "contract_value": 6626402
+  },
+  {
+    "project_id": "hist-0210",
+    "penalty_per_week": 51623,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 550691,
+    "handover_date": "2022-03-12",
+    "contract_value": 5899527
+  },
+  {
+    "project_id": "hist-0211",
+    "penalty_per_week": 77967,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 884638,
+    "handover_date": "2023-02-18",
+    "contract_value": 8041026
+  },
+  {
+    "project_id": "hist-0212",
+    "penalty_per_week": 201877,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1232594,
+    "handover_date": "2022-09-13",
+    "contract_value": 10497817
+  },
+  {
+    "project_id": "hist-0213",
+    "penalty_per_week": 79309,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 652160,
+    "handover_date": "2023-03-20",
+    "contract_value": 7319808
+  },
+  {
+    "project_id": "hist-0214",
+    "penalty_per_week": 199015,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1374540,
+    "handover_date": "2022-10-19",
+    "contract_value": 10663898
+  },
+  {
+    "project_id": "hist-0215",
+    "penalty_per_week": 27292,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 190776,
+    "handover_date": "2021-12-06",
+    "contract_value": 2224056
+  },
+  {
+    "project_id": "hist-0216",
+    "penalty_per_week": 29476,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 403529,
+    "handover_date": "2021-08-31",
+    "contract_value": 3684602
+  },
+  {
+    "project_id": "hist-0217",
+    "penalty_per_week": 7966,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 153111,
+    "handover_date": "2022-11-18",
+    "contract_value": 1407569
+  },
+  {
+    "project_id": "hist-0218",
+    "penalty_per_week": 35650,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 426746,
+    "handover_date": "2024-02-07",
+    "contract_value": 4199452
+  },
+  {
+    "project_id": "hist-0219",
+    "penalty_per_week": 17047,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 140644,
+    "handover_date": "2021-11-22",
+    "contract_value": 1207210
+  },
+  {
+    "project_id": "hist-0220",
+    "penalty_per_week": 218425,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1027919,
+    "handover_date": "2023-03-18",
+    "contract_value": 12630047
+  },
+  {
+    "project_id": "hist-0221",
+    "penalty_per_week": 108667,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 584330,
+    "handover_date": "2021-06-08",
+    "contract_value": 5464208
+  },
+  {
+    "project_id": "hist-0222",
+    "penalty_per_week": 238833,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1554821,
+    "handover_date": "2021-12-21",
+    "contract_value": 14418294
+  },
+  {
+    "project_id": "hist-0223",
+    "penalty_per_week": 141978,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 998160,
+    "handover_date": "2021-03-04",
+    "contract_value": 8549747
+  },
+  {
+    "project_id": "hist-0224",
+    "penalty_per_week": 129272,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1070600,
+    "handover_date": "2021-03-17",
+    "contract_value": 10071813
+  },
+  {
+    "project_id": "hist-0225",
+    "penalty_per_week": 37959,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1020602,
+    "handover_date": "2022-06-06",
+    "contract_value": 7231114
+  },
+  {
+    "project_id": "hist-0226",
+    "penalty_per_week": 157150,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1027719,
+    "handover_date": "2021-07-11",
+    "contract_value": 8131655
+  },
+  {
+    "project_id": "hist-0227",
+    "penalty_per_week": 89717,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 827521,
+    "handover_date": "2022-09-03",
+    "contract_value": 6058373
+  },
+  {
+    "project_id": "hist-0228",
+    "penalty_per_week": 38781,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 319401,
+    "handover_date": "2022-10-19",
+    "contract_value": 2773387
+  },
+  {
+    "project_id": "hist-0229",
+    "penalty_per_week": 118350,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 640038,
+    "handover_date": "2023-05-10",
+    "contract_value": 5960802
+  },
+  {
+    "project_id": "hist-0230",
+    "penalty_per_week": 48085,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 691135,
+    "handover_date": "2021-04-05",
+    "contract_value": 7465734
+  },
+  {
+    "project_id": "hist-0231",
+    "penalty_per_week": 128454,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1204450,
+    "handover_date": "2020-12-13",
+    "contract_value": 11938788
+  },
+  {
+    "project_id": "hist-0232",
+    "penalty_per_week": 15548,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 343583,
+    "handover_date": "2021-06-13",
+    "contract_value": 2461173
+  },
+  {
+    "project_id": "hist-0233",
+    "penalty_per_week": 111665,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1353545,
+    "handover_date": "2022-09-23",
+    "contract_value": 12532342
+  },
+  {
+    "project_id": "hist-0234",
+    "penalty_per_week": 29887,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 252453,
+    "handover_date": "2022-08-06",
+    "contract_value": 1792738
+  },
+  {
+    "project_id": "hist-0235",
+    "penalty_per_week": 129329,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1834286,
+    "handover_date": "2022-09-14",
+    "contract_value": 14554426
+  },
+  {
+    "project_id": "hist-0236",
+    "penalty_per_week": 171007,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1656634,
+    "handover_date": "2022-05-14",
+    "contract_value": 12546579
+  },
+  {
+    "project_id": "hist-0237",
+    "penalty_per_week": 19825,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 170999,
+    "handover_date": "2022-11-01",
+    "contract_value": 1560344
+  },
+  {
+    "project_id": "hist-0238",
+    "penalty_per_week": 40338,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 290888,
+    "handover_date": "2021-10-18",
+    "contract_value": 3614245
+  },
+  {
+    "project_id": "hist-0239",
+    "penalty_per_week": 38975,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 235588,
+    "handover_date": "2023-09-05",
+    "contract_value": 2293004
+  },
+  {
+    "project_id": "hist-0240",
+    "penalty_per_week": 33434,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 209345,
+    "handover_date": "2022-09-17",
+    "contract_value": 2229715
+  },
+  {
+    "project_id": "hist-0241",
+    "penalty_per_week": 41093,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 208820,
+    "handover_date": "2021-10-27",
+    "contract_value": 2146415
+  },
+  {
+    "project_id": "hist-0242",
+    "penalty_per_week": 65993,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 510008,
+    "handover_date": "2022-03-12",
+    "contract_value": 3494945
+  },
+  {
+    "project_id": "hist-0243",
+    "penalty_per_week": 17117,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 121811,
+    "handover_date": "2021-05-01",
+    "contract_value": 1062444
+  },
+  {
+    "project_id": "hist-0244",
+    "penalty_per_week": 70869,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1754264,
+    "handover_date": "2021-12-09",
+    "contract_value": 14114531
+  },
+  {
+    "project_id": "hist-0245",
+    "penalty_per_week": 33949,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 341653,
+    "handover_date": "2023-01-18",
+    "contract_value": 3758774
+  },
+  {
+    "project_id": "hist-0246",
+    "penalty_per_week": 13123,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 263305,
+    "handover_date": "2023-04-07",
+    "contract_value": 1973190
+  },
+  {
+    "project_id": "hist-0247",
+    "penalty_per_week": 42259,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 393114,
+    "handover_date": "2023-11-15",
+    "contract_value": 4102977
+  },
+  {
+    "project_id": "hist-0248",
+    "penalty_per_week": 3300,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 37448,
+    "handover_date": "2022-03-12",
+    "contract_value": 336553
+  },
+  {
+    "project_id": "hist-0249",
+    "penalty_per_week": 84530,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 447380,
+    "handover_date": "2022-12-08",
+    "contract_value": 4245884
+  },
+  {
+    "project_id": "hist-0250",
+    "penalty_per_week": 150367,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1394135,
+    "handover_date": "2021-02-23",
+    "contract_value": 14349864
+  },
+  {
+    "project_id": "hist-0251",
+    "penalty_per_week": 19876,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 330097,
+    "handover_date": "2022-03-20",
+    "contract_value": 2399389
+  },
+  {
+    "project_id": "hist-0252",
+    "penalty_per_week": 9817,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 149404,
+    "handover_date": "2020-12-05",
+    "contract_value": 1726723
+  },
+  {
+    "project_id": "hist-0253",
+    "penalty_per_week": 146706,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1299330,
+    "handover_date": "2023-09-07",
+    "contract_value": 12525903
+  },
+  {
+    "project_id": "hist-0254",
+    "penalty_per_week": 13245,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 221765,
+    "handover_date": "2022-04-26",
+    "contract_value": 1493429
+  },
+  {
+    "project_id": "hist-0255",
+    "penalty_per_week": 21331,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 404366,
+    "handover_date": "2021-02-23",
+    "contract_value": 2893123
+  },
+  {
+    "project_id": "hist-0256",
+    "penalty_per_week": 13904,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 78374,
+    "handover_date": "2022-09-03",
+    "contract_value": 825516
+  },
+  {
+    "project_id": "hist-0257",
+    "penalty_per_week": 132310,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 651788,
+    "handover_date": "2023-03-03",
+    "contract_value": 7628019
+  },
+  {
+    "project_id": "hist-0258",
+    "penalty_per_week": 52312,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1148893,
+    "handover_date": "2021-07-17",
+    "contract_value": 9977709
+  },
+  {
+    "project_id": "hist-0259",
+    "penalty_per_week": 118465,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1196311,
+    "handover_date": "2021-12-31",
+    "contract_value": 9439115
+  },
+  {
+    "project_id": "hist-0260",
+    "penalty_per_week": 9872,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 57993,
+    "handover_date": "2021-03-11",
+    "contract_value": 560551
+  },
+  {
+    "project_id": "hist-0261",
+    "penalty_per_week": 9645,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 152795,
+    "handover_date": "2021-10-05",
+    "contract_value": 1864549
+  },
+  {
+    "project_id": "hist-0262",
+    "penalty_per_week": 38615,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 179072,
+    "handover_date": "2022-03-23",
+    "contract_value": 2096448
+  },
+  {
+    "project_id": "hist-0263",
+    "penalty_per_week": 100581,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1497588,
+    "handover_date": "2022-05-26",
+    "contract_value": 12743607
+  },
+  {
+    "project_id": "hist-0264",
+    "penalty_per_week": 134206,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 953781,
+    "handover_date": "2023-03-22",
+    "contract_value": 7785284
+  },
+  {
+    "project_id": "hist-0265",
+    "penalty_per_week": 166549,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1761527,
+    "handover_date": "2022-11-16",
+    "contract_value": 12325952
+  },
+  {
+    "project_id": "hist-0266",
+    "penalty_per_week": 5552,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 49492,
+    "handover_date": "2021-01-07",
+    "contract_value": 599243
+  },
+  {
+    "project_id": "hist-0267",
+    "penalty_per_week": 82893,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 817777,
+    "handover_date": "2020-09-12",
+    "contract_value": 9318732
+  },
+  {
+    "project_id": "hist-0268",
+    "penalty_per_week": 25154,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 217293,
+    "handover_date": "2022-04-30",
+    "contract_value": 1689057
+  },
+  {
+    "project_id": "hist-0269",
+    "penalty_per_week": 22023,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 403692,
+    "handover_date": "2022-04-22",
+    "contract_value": 3054757
+  },
+  {
+    "project_id": "hist-0270",
+    "penalty_per_week": 7648,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 136707,
+    "handover_date": "2021-12-22",
+    "contract_value": 1136704
+  },
+  {
+    "project_id": "hist-0271",
+    "penalty_per_week": 24786,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 398566,
+    "handover_date": "2022-05-22",
+    "contract_value": 3278208
+  },
+  {
+    "project_id": "hist-0272",
+    "penalty_per_week": 226465,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1338529,
+    "handover_date": "2023-07-15",
+    "contract_value": 14814434
+  },
+  {
+    "project_id": "hist-0273",
+    "penalty_per_week": 61246,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 385897,
+    "handover_date": "2021-02-10",
+    "contract_value": 3497278
+  },
+  {
+    "project_id": "hist-0274",
+    "penalty_per_week": 97538,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 454641,
+    "handover_date": "2024-02-02",
+    "contract_value": 5052407
+  },
+  {
+    "project_id": "hist-0275",
+    "penalty_per_week": 92765,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 869035,
+    "handover_date": "2022-07-30",
+    "contract_value": 7713874
+  },
+  {
+    "project_id": "hist-0276",
+    "penalty_per_week": 156916,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1206354,
+    "handover_date": "2023-10-21",
+    "contract_value": 10108253
+  },
+  {
+    "project_id": "hist-0277",
+    "penalty_per_week": 5016,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 75179,
+    "handover_date": "2021-09-08",
+    "contract_value": 663358
+  },
+  {
+    "project_id": "hist-0278",
+    "penalty_per_week": 38383,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 321091,
+    "handover_date": "2022-03-01",
+    "contract_value": 3227571
+  },
+  {
+    "project_id": "hist-0279",
+    "penalty_per_week": 66628,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 556150,
+    "handover_date": "2022-02-28",
+    "contract_value": 4184505
+  },
+  {
+    "project_id": "hist-0280",
+    "penalty_per_week": 197539,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1211363,
+    "handover_date": "2021-05-10",
+    "contract_value": 11518223
+  },
+  {
+    "project_id": "hist-0281",
+    "penalty_per_week": 194427,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 2087074,
+    "handover_date": "2021-12-26",
+    "contract_value": 14937156
+  },
+  {
+    "project_id": "hist-0282",
+    "penalty_per_week": 27235,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 217522,
+    "handover_date": "2022-12-16",
+    "contract_value": 1487207
+  },
+  {
+    "project_id": "hist-0283",
+    "penalty_per_week": 29885,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 275333,
+    "handover_date": "2020-04-27",
+    "contract_value": 1843349
+  },
+  {
+    "project_id": "hist-0284",
+    "penalty_per_week": 56243,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 879686,
+    "handover_date": "2023-09-23",
+    "contract_value": 6115577
+  },
+  {
+    "project_id": "hist-0285",
+    "penalty_per_week": 12626,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 97904,
+    "handover_date": "2022-08-10",
+    "contract_value": 736075
+  },
+  {
+    "project_id": "hist-0286",
+    "penalty_per_week": 25068,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 473215,
+    "handover_date": "2022-10-29",
+    "contract_value": 4493173
+  },
+  {
+    "project_id": "hist-0287",
+    "penalty_per_week": 61976,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 828409,
+    "handover_date": "2021-11-16",
+    "contract_value": 8603529
+  },
+  {
+    "project_id": "hist-0288",
+    "penalty_per_week": 148416,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1551153,
+    "handover_date": "2022-05-27",
+    "contract_value": 14994377
+  },
+  {
+    "project_id": "hist-0289",
+    "penalty_per_week": 154948,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1071514,
+    "handover_date": "2023-07-07",
+    "contract_value": 8747259
+  },
+  {
+    "project_id": "hist-0290",
+    "penalty_per_week": 31591,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 510877,
+    "handover_date": "2022-01-22",
+    "contract_value": 4666756
+  },
+  {
+    "project_id": "hist-0291",
+    "penalty_per_week": 183589,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1272592,
+    "handover_date": "2022-11-26",
+    "contract_value": 12694141
+  },
+  {
+    "project_id": "hist-0292",
+    "penalty_per_week": 48841,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 689063,
+    "handover_date": "2023-07-24",
+    "contract_value": 7523223
+  },
+  {
+    "project_id": "hist-0293",
+    "penalty_per_week": 85186,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1176333,
+    "handover_date": "2022-02-19",
+    "contract_value": 9039149
+  },
+  {
+    "project_id": "hist-0294",
+    "penalty_per_week": 83972,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1363165,
+    "handover_date": "2020-10-01",
+    "contract_value": 9664543
+  },
+  {
+    "project_id": "hist-0295",
+    "penalty_per_week": 55952,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 915348,
+    "handover_date": "2022-07-12",
+    "contract_value": 8369153
+  },
+  {
+    "project_id": "hist-0296",
+    "penalty_per_week": 12285,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 123601,
+    "handover_date": "2022-04-28",
+    "contract_value": 1216595
+  },
+  {
+    "project_id": "hist-0297",
+    "penalty_per_week": 24768,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 438556,
+    "handover_date": "2022-05-23",
+    "contract_value": 3007912
+  },
+  {
+    "project_id": "hist-0298",
+    "penalty_per_week": 22536,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 384235,
+    "handover_date": "2021-05-17",
+    "contract_value": 2847579
+  },
+  {
+    "project_id": "hist-0299",
+    "penalty_per_week": 95242,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 585828,
+    "handover_date": "2023-10-20",
+    "contract_value": 6504577
+  },
+  {
+    "project_id": "hist-0300",
+    "penalty_per_week": 17721,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 152205,
+    "handover_date": "2021-11-19",
+    "contract_value": 1666240
+  },
+  {
+    "project_id": "hist-0301",
+    "penalty_per_week": 73545,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1306052,
+    "handover_date": "2022-08-30",
+    "contract_value": 9013746
+  },
+  {
+    "project_id": "hist-0302",
+    "penalty_per_week": 238367,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1070868,
+    "handover_date": "2022-03-05",
+    "contract_value": 12536011
+  },
+  {
+    "project_id": "hist-0303",
+    "penalty_per_week": 13379,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 120964,
+    "handover_date": "2021-09-18",
+    "contract_value": 1175589
+  },
+  {
+    "project_id": "hist-0304",
+    "penalty_per_week": 52214,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 768459,
+    "handover_date": "2021-04-03",
+    "contract_value": 6578132
+  },
+  {
+    "project_id": "hist-0305",
+    "penalty_per_week": 106876,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 748579,
+    "handover_date": "2022-02-12",
+    "contract_value": 7339259
+  },
+  {
+    "project_id": "hist-0306",
+    "penalty_per_week": 83617,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 739754,
+    "handover_date": "2021-07-22",
+    "contract_value": 6183514
+  },
+  {
+    "project_id": "hist-0307",
+    "penalty_per_week": 109595,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1404948,
+    "handover_date": "2021-12-01",
+    "contract_value": 14313593
+  },
+  {
+    "project_id": "hist-0308",
+    "penalty_per_week": 103912,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 922711,
+    "handover_date": "2022-05-13",
+    "contract_value": 8146505
+  },
+  {
+    "project_id": "hist-0309",
+    "penalty_per_week": 62351,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 875450,
+    "handover_date": "2022-11-06",
+    "contract_value": 6561504
+  },
+  {
+    "project_id": "hist-0310",
+    "penalty_per_week": 24758,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 352331,
+    "handover_date": "2022-12-13",
+    "contract_value": 3186829
+  },
+  {
+    "project_id": "hist-0311",
+    "penalty_per_week": 90304,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 918574,
+    "handover_date": "2023-01-21",
+    "contract_value": 6378057
+  },
+  {
+    "project_id": "hist-0312",
+    "penalty_per_week": 19592,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 148484,
+    "handover_date": "2023-01-25",
+    "contract_value": 1214547
+  },
+  {
+    "project_id": "hist-0313",
+    "penalty_per_week": 104192,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1384247,
+    "handover_date": "2022-05-08",
+    "contract_value": 10355059
+  },
+  {
+    "project_id": "hist-0314",
+    "penalty_per_week": 100914,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 826639,
+    "handover_date": "2021-09-25",
+    "contract_value": 8900542
+  },
+  {
+    "project_id": "hist-0315",
+    "penalty_per_week": 91687,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1045548,
+    "handover_date": "2022-11-20",
+    "contract_value": 10951127
+  },
+  {
+    "project_id": "hist-0316",
+    "penalty_per_week": 149376,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1168480,
+    "handover_date": "2022-05-11",
+    "contract_value": 9185075
+  },
+  {
+    "project_id": "hist-0317",
+    "penalty_per_week": 99038,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1355407,
+    "handover_date": "2022-09-04",
+    "contract_value": 11823328
+  },
+  {
+    "project_id": "hist-0318",
+    "penalty_per_week": 208085,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1424898,
+    "handover_date": "2023-12-31",
+    "contract_value": 10794066
+  },
+  {
+    "project_id": "hist-0319",
+    "penalty_per_week": 89905,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 2182943,
+    "handover_date": "2024-02-29",
+    "contract_value": 14846898
+  },
+  {
+    "project_id": "hist-0320",
+    "penalty_per_week": 21858,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 276470,
+    "handover_date": "2022-07-31",
+    "contract_value": 2681527
+  },
+  {
+    "project_id": "hist-0321",
+    "penalty_per_week": 213959,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1490090,
+    "handover_date": "2021-01-02",
+    "contract_value": 11961549
+  },
+  {
+    "project_id": "hist-0322",
+    "penalty_per_week": 53174,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 472294,
+    "handover_date": "2022-01-01",
+    "contract_value": 3763308
+  },
+  {
+    "project_id": "hist-0323",
+    "penalty_per_week": 152970,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1371278,
+    "handover_date": "2021-12-26",
+    "contract_value": 9560614
+  },
+  {
+    "project_id": "hist-0324",
+    "penalty_per_week": 211746,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1485513,
+    "handover_date": "2023-01-19",
+    "contract_value": 12975908
+  },
+  {
+    "project_id": "hist-0325",
+    "penalty_per_week": 109577,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1368689,
+    "handover_date": "2021-08-06",
+    "contract_value": 13365958
+  },
+  {
+    "project_id": "hist-0326",
+    "penalty_per_week": 140481,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 582426,
+    "handover_date": "2023-03-20",
+    "contract_value": 7158320
+  },
+  {
+    "project_id": "hist-0327",
+    "penalty_per_week": 61214,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1040790,
+    "handover_date": "2022-11-13",
+    "contract_value": 10478818
+  },
+  {
+    "project_id": "hist-0328",
+    "penalty_per_week": 56309,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 572755,
+    "handover_date": "2023-01-05",
+    "contract_value": 6376771
+  },
+  {
+    "project_id": "hist-0329",
+    "penalty_per_week": 47979,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 879887,
+    "handover_date": "2022-03-11",
+    "contract_value": 7871366
+  },
+  {
+    "project_id": "hist-0330",
+    "penalty_per_week": 12352,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 108647,
+    "handover_date": "2023-09-11",
+    "contract_value": 739973
+  },
+  {
+    "project_id": "hist-0331",
+    "penalty_per_week": 117295,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1556292,
+    "handover_date": "2023-05-17",
+    "contract_value": 10447672
+  },
+  {
+    "project_id": "hist-0332",
+    "penalty_per_week": 69414,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1303204,
+    "handover_date": "2020-05-19",
+    "contract_value": 9772068
+  },
+  {
+    "project_id": "hist-0333",
+    "penalty_per_week": 32202,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 272120,
+    "handover_date": "2021-03-22",
+    "contract_value": 3147768
+  },
+  {
+    "project_id": "hist-0334",
+    "penalty_per_week": 16534,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 175654,
+    "handover_date": "2023-06-08",
+    "contract_value": 1890298
+  },
+  {
+    "project_id": "hist-0335",
+    "penalty_per_week": 72572,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 1349948,
+    "handover_date": "2022-06-10",
+    "contract_value": 10723895
+  },
+  {
+    "project_id": "hist-0336",
+    "penalty_per_week": 21367,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 312703,
+    "handover_date": "2022-08-01",
+    "contract_value": 2677472
+  },
+  {
+    "project_id": "hist-0337",
+    "penalty_per_week": 131255,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 663814,
+    "handover_date": "2023-03-22",
+    "contract_value": 8295112
+  },
+  {
+    "project_id": "hist-0338",
+    "penalty_per_week": 42951,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 229951,
+    "handover_date": "2021-07-25",
+    "contract_value": 2847556
+  },
+  {
+    "project_id": "hist-0339",
+    "penalty_per_week": 78193,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1257074,
+    "handover_date": "2021-06-06",
+    "contract_value": 9071788
+  },
+  {
+    "project_id": "hist-0340",
+    "penalty_per_week": 159331,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1383348,
+    "handover_date": "2022-07-22",
+    "contract_value": 11499748
+  },
+  {
+    "project_id": "hist-0341",
+    "penalty_per_week": 81883,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 791026,
+    "handover_date": "2022-10-07",
+    "contract_value": 7960865
+  },
+  {
+    "project_id": "hist-0342",
+    "penalty_per_week": 33342,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 768363,
+    "handover_date": "2021-11-06",
+    "contract_value": 6364346
+  },
+  {
+    "project_id": "hist-0343",
+    "penalty_per_week": 14773,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 80540,
+    "handover_date": "2021-12-08",
+    "contract_value": 984054
+  },
+  {
+    "project_id": "hist-0344",
+    "penalty_per_week": 63827,
+    "ld_threshold_days": 14,
+    "max_ld_cap": 556027,
+    "handover_date": "2023-04-05",
+    "contract_value": 6511403
+  },
+  {
+    "project_id": "hist-0345",
+    "penalty_per_week": 178744,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1364318,
+    "handover_date": "2022-12-19",
+    "contract_value": 9694548
+  },
+  {
+    "project_id": "hist-0346",
+    "penalty_per_week": 63228,
+    "ld_threshold_days": 10,
+    "max_ld_cap": 1002881,
+    "handover_date": "2021-03-11",
+    "contract_value": 7240926
+  },
+  {
+    "project_id": "hist-0347",
+    "penalty_per_week": 98850,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 1248120,
+    "handover_date": "2021-02-09",
+    "contract_value": 9177176
+  },
+  {
+    "project_id": "hist-0348",
+    "penalty_per_week": 198778,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 1406184,
+    "handover_date": "2021-04-11",
+    "contract_value": 10425106
+  },
+  {
+    "project_id": "hist-0349",
+    "penalty_per_week": 24171,
+    "ld_threshold_days": 21,
+    "max_ld_cap": 278637,
+    "handover_date": "2023-04-15",
+    "contract_value": 2572904
+  },
+  {
+    "project_id": "hist-0350",
+    "penalty_per_week": 178704,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 2033697,
+    "handover_date": "2022-10-25",
+    "contract_value": 14147817
+  },
+  {
+    "project_id": "demo-005",
+    "penalty_per_week": 8000,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 48000,
+    "handover_date": "2026-04-27",
+    "contract_value": 220000
+  },
+  {
+    "project_id": "demo-006",
+    "penalty_per_week": 12000,
+    "ld_threshold_days": 7,
+    "max_ld_cap": 96000,
+    "handover_date": "2026-05-11",
+    "contract_value": 380000
+  }
+]

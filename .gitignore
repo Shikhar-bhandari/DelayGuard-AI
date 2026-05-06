@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.pkl
+# joblib models tracked intentionally (ML model needed to run the app)
+# data/generated tracked intentionally (seed data needed to run the app)
+node_modules/
+dashboard/dist/
+.DS_Store

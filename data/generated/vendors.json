@@ -1,0 +1,107 @@
+[
+  {
+    "id": 0,
+    "name": "BuildRight Asia",
+    "category": "Construction",
+    "reliability_score": 0.82,
+    "avg_delay_days": 6
+  },
+  {
+    "id": 1,
+    "name": "PrimeBuild Contractors",
+    "category": "Construction",
+    "reliability_score": 0.71,
+    "avg_delay_days": 11
+  },
+  {
+    "id": 2,
+    "name": "Apex Civil Works",
+    "category": "Construction",
+    "reliability_score": 0.88,
+    "avg_delay_days": 4
+  },
+  {
+    "id": 3,
+    "name": "Griffin MEP Services",
+    "category": "MEP",
+    "reliability_score": 0.79,
+    "avg_delay_days": 8
+  },
+  {
+    "id": 4,
+    "name": "TechnoMEP Sdn Bhd",
+    "category": "MEP",
+    "reliability_score": 0.65,
+    "avg_delay_days": 14
+  },
+  {
+    "id": 5,
+    "name": "Schneider Electric",
+    "category": "Equipment",
+    "reliability_score": 0.91,
+    "avg_delay_days": 3
+  },
+  {
+    "id": 6,
+    "name": "Vertiv Systems",
+    "category": "Equipment",
+    "reliability_score": 0.84,
+    "avg_delay_days": 5
+  },
+  {
+    "id": 7,
+    "name": "CoolTech HVAC",
+    "category": "Equipment",
+    "reliability_score": 0.6,
+    "avg_delay_days": 18
+  },
+  {
+    "id": 8,
+    "name": "ISS Facilities",
+    "category": "FM",
+    "reliability_score": 0.87,
+    "avg_delay_days": 4
+  },
+  {
+    "id": 9,
+    "name": "OCS Group",
+    "category": "FM",
+    "reliability_score": 0.75,
+    "avg_delay_days": 9
+  },
+  {
+    "id": 10,
+    "name": "Sodexo APAC",
+    "category": "FM",
+    "reliability_score": 0.8,
+    "avg_delay_days": 6
+  },
+  {
+    "id": 11,
+    "name": "Cisco Systems",
+    "category": "IT",
+    "reliability_score": 0.93,
+    "avg_delay_days": 2
+  },
+  {
+    "id": 12,
+    "name": "Dell Technologies",
+    "category": "IT",
+    "reliability_score": 0.88,
+    "avg_delay_days": 5
+  },
+  {
+    "id": 13,
+    "name": "NetConnect Solutions",
+    "category": "IT",
+    "reliability_score": 0.68,
+    "avg_delay_days": 13
+  },
+  {
+    "id": 14,
+    "name": "Infra-IT Pte Ltd",
+    "category": "IT",
+    "reliability_score": 0.72,
+    "avg_delay_days": 10
+  }
+]
